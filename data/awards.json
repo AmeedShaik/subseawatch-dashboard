@@ -29,13 +29,13 @@
     "date": "2026-12-15",
     "co": "SLB",
     "operator": "ExxonMobil",
-    "project": "OneSubsea wins sixth consecutive ExxonMobil Guyana umbilical contract for Longtail",
+    "project": "SLB OneSubsea Wins Sixth Consecutive Umbilical Contract From ExxonMobil Guyana",
     "region": "Guyana / Suriname",
-    "scope": "OneSubsea wins sixth consecutive ExxonMobil Guyana umbilical contract for Longtail - Oil & Gas Middle East",
+    "scope": "SLB OneSubsea Wins Sixth Consecutive Umbilical Contract From ExxonMobil Guyana - Ocean News & Technology",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81V3JSSVptRTVNdnRXVjlObllYSGVtR3pYc1A4M1ExaXlRNHFwbnVQS285OWloa3QyS1A5RHJyalE0Rk5iTVZ6M045bzJoWnB1NTBrc3c2dy1tbXlwYk52UEtWbzU5bHRzbDRoQ3piMENKR3ZxUnB3?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVljOFdoODBocEdjcUtndjBUU1NBMTd6czFaX1N0SzBUYjAzYzQyX0Q2Ti1Ba2pCWlhnV1FHcFdJOFpDaThxYUhoX21lSkxaaEFxNmFrRXBBX09EYjVfRVF2cEtkRXpfQWd2Y05jaExYUUo0cnRScEJiYkZ0UjQyaFRlbG9uTElPSEpTT2hzam5BWkw4OGZKVWwxWUw2SUZNSnVSRUdGYXNKMWdISWxwZlZpMA?oc=5",
     "source": "SLB Newsroom (Google News RSS)"
   },
   {
@@ -209,6 +209,19 @@
   },
   {
     "date": "2026-11-20",
+    "co": "BH",
+    "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)"
+  },
+  {
+    "date": "2026-11-20",
     "co": "FTI",
     "operator": "ExxonMobil",
     "project": "TechnipFMC wins subsea contracts for ExxonMobil Guyana’s Longtail project",
@@ -299,16 +312,29 @@
     "source": "Baker Hughes Subsea (Google News RSS)"
   },
   {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
+    "project": "McDermott and Baker Hughes win subsea role at Australian gas megaproject",
+    "region": "Asia Pacific",
+    "scope": "McDermott and Baker Hughes win subsea role at Australian gas megaproject - Upstream Online",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZlJCQ2VFQWhVVmJyY0hzMXRxUGhiR0NJOGxpRldNVGxtTnhoSEd4bXJySFR6SXE1Q1ZiS0FBcWhwQjNBLXA0X2FGUnl5OU1tMTJ6ek9saWRGNnlFLUNVby00YUxKcUZXWUE3VWkzeF9wSzFyS0xGeGVlNGJidUMtdzNkZUMtSUxSa1N0NlFzTnY1OUQ1R0pfYUdXdjFDLUFtZUR6V1VTTHM3YmF5ZFJOQkh2MTZwb1g5SnFPT1N2QjlfUkN4OGVoMzYtRE80QQ?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)"
+  },
+  {
     "date": "2026-11-18",
     "co": "SAI",
     "operator": "—",
     "project": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname",
     "region": "Guyana / Suriname",
-    "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Yahoo Finance",
+    "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Nasdaq",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMDUxTFZURWNjWkdldjA4RGFzaHpCMEc0RTVXbDQ0SE9Td3JaeXk2ank4Um9Wbi0zNDBHUjE2Zm1qc1NZVmRROTN0dEJHT0NySEhfU1hCbWJJT3RjNG1VWVFtbm5VZ0k3UzVfa2ZtbUdnZnprSGxrbXVyWGpzV1FZWWlSUEdhTUpEZ1ZGSlRsVFBQSDRMY2FGa3RCUlA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzNLY1lLSmlNTUJQMl81V28tOS1iUDJ5OURYMjBYcmNaTzFKMU94bFE4OXFqWDJQLXVsVE54aDhJd3oxd2xseFgwOEFZSWlFbjJVLVBTZk5MWmNEVlBPOTVudkFhN0JMVUZCUm9pb1g2Q0xYSE1LN0ZqaDFiQW14U01FaXQ4YVpnMjJENVdRTzhaUnc5VjY1RFVR?oc=5",
     "source": "Saipem (Google News RSS)"
   },
   {
@@ -853,6 +879,19 @@
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjdkRXBxQ3lVRmhac0hQeS1PTHZ4clRucWV2U2RwVjRoeTFGWTFBc0o2Y2xDSktIUW1zalA3ODRNNlRiQ1N0eG5FMG9tRWlYUEFlZVoxdnhZMTRUOEQ2a2lzc3ZvaGRFQ1hzZ1J1dVVCdk5SU2VPOHBOVzdGTFlFRmpXa0ZVOXFSZmp6ZVVkZURPbXVoYVBad2l1SDd1VmFEa2RBLVhiSXZCNm5ZT2hNMmF4RXYySUNqc3lF?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)"
+  },
+  {
+    "date": "2026-09-04",
+    "co": "S7",
+    "operator": "—",
+    "project": "EU hits pause on Saipem-Subsea7 merger review",
+    "region": "Global",
+    "scope": "EU hits pause on Saipem-Subsea7 merger review - Splash247",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "merger",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhQmtiTHVDOTIyZGozNG53SDBRVEJXTkFaUTJya21lVW5paHFFWm9VamgwLVZkS2JqSGFBVUw4eWR6c20wU25idTN3MnlCR3dhNkQ3ZkMzSWNzX2dMQmtOX2hfOU5OcnF0WmROeTdGYkZYOUdXOXNj?oc=5",
+    "source": "Subsea7 (Google News RSS)"
   },
   {
     "date": "2026-09-02",
@@ -1555,13 +1594,13 @@
     "date": "2026-06-25",
     "co": "BH",
     "operator": "—",
-    "project": "Baker Hughes wins Greater PAJ subsea systems contract",
-    "region": "Middle East",
-    "scope": "Baker Hughes wins Greater PAJ subsea systems contract - Oil & Gas Middle East",
+    "project": "Baker Hughes wins contract from Azule Energy for Greater PAJ project",
+    "region": "Global",
+    "scope": "Baker Hughes wins contract from Azule Energy for Greater PAJ project - Offshore Technology",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GWF9ycGlsNkNYOXhXbjk3NGd0WmlDU09aa3REZnhLcF80YmF1bGx1Ym42VlM0NC1nT0FPSTRsRHRKVVZyRmdSN3l1LU9Ta09IVTV1eUxLXzlIeHVzbmNxLXZVS0szWVhGeUdmc19QV1RzUkhXTjVqMGQ3Yw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOald3QlZUUFRWQlBQc3pJQXk2N1I3bEYxTXFyd0VpUjZ6NVF0bnJKQldnQkVtOVM3RkFmMmRwWkJCbjh3M1k3UXM0WXBqaDRUM1MwbEFyUFNaMWxDRWNIeE1wdENicENLQnBya2xnSlVES2tvTE15THZvUlljdmxzVlNBZlg4dzdrR0xVLTVYdnNLZw?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)"
   },
   {
@@ -1600,6 +1639,19 @@
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb282YnlJZXZaMFQ4MnF0N2VodnR0cndvZThuNXZ3MnF2RWRhMUlud0V1OVc2MEhDYU9mRWptZVZtSUxuZXhTLWlZOWtCOG55NnliOUhXRmc3VFl3Ql9rQ18xM1FhQnlSaUN1amw0d3E5Y3M2NGhJVUhKRGNVcXNZSGVYM0hUa0ZUZWdOVjhnV3dnalgwYzhrTmtFMUZBSWhTTHl6RkZBbEUta0c1QmFfb2dn?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)"
+  },
+  {
+    "date": "2026-06-25",
+    "co": "BH",
+    "operator": "—",
+    "project": "Baker Hughes wins subsea systems contract for Angola's Greater PAJ field",
+    "region": "West Africa",
+    "scope": "Baker Hughes wins subsea systems contract for Angola's Greater PAJ field - World Oil",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWGdST2dRTHg3Q3BHNzBYOTIxWnRLQmNPekRPQWt4dGN1T1RBZDlFMUVLNjZMR2RwUnd5bFhxOUxMR1JlemRTUWZaZHlLNTQ5WWNPSXlpWkRTRWFITFYzVnlDejZoTWtBQ19qa2ZCeFBLUS1WWnVsUDFSR21HY3J4Nk5zM3NwcFo5Rk1yZ2Vld1VkTXZXSlZQRFJwM244WExpdDhfai1IR1p5RDJ1NnlpQWt3bw?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)"
   },
   {
@@ -2510,7 +2562,8 @@
     "value": "$500M–1B",
     "band": "value",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOEE4bjAzdmpJV1R6c0tkdl9HUVRUZ3F6SG5EM2g3R1dNWHl6OHFwOEdhemtWcmZkc3c4Wmk2dXpIamtKbEx2RU5WZWt2MkNKQVBwU2lnVDRzWWVvcDV6S1drV3hLb01LZ1V6OUZmNjBfOWlwd1FmeFNOVEhuZm5wQVVUOEg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOEE4bjAzdmpJV1R6c0tkdl9HUVRUZ3F6SG5EM2g3R1dNWHl6OHFwOEdhemtWcmZkc3c4Wmk2dXpIamtKbEx2RU5WZWt2MkNKQVBwU2lnVDRzWWVvcDV6S1drV3hLb01LZ1V6OUZmNjBfOWlwd1FmeFNOVEhuZm5wQVVUOEg?oc=5",
+    "source": "Saipem (Google News RSS)"
   },
   {
     "date": "2025-12-26",
@@ -2779,13 +2832,13 @@
     "date": "2025-11-18",
     "co": "SLB",
     "operator": "bp",
-    "project": "SLB OneSubsea Secures Subsea Boosting Contract for bp’s Thunder Horse Project in Gulf of America",
-    "region": "Gulf of America",
-    "scope": "SLB OneSubsea Secures Subsea Boosting Contract for bp’s Thunder Horse Project in Gulf of America - SLB",
+    "project": "BP awards SLB OneSubsea boosting contract for Thunder Horse",
+    "region": "Global",
+    "scope": "BP awards SLB OneSubsea boosting contract for Thunder Horse - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQThBTEN5NzBzVXlsc2NpV09aTVphODJicGQ1RmJNY1c0bVR3a3dXSzNGeThLc1Fqc0lDUnRzbllqd1ZtSENKcW9BMlkzLTZLb2hjREVOc0hHbkxwYTV6OTM1RWNoYUdSc3hjRnJZdFNYRmlBc1QzZElHc1dxVTVHdXRNZHFOaWpW?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5",
     "source": "SLB Newsroom (Google News RSS)"
   },
   {
@@ -2837,6 +2890,19 @@
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdk5WQ05MbDFjeTl6QVBtVVFXWm9VSDJPc3NhT25naW9kR1VCZGxwa1FscFhFcTNwMjBCRVRtWGRQWXJqcnhjNWl3UFFvTi1tNmp5alNJdUtaa2hkVWQwVFg1X0lVR21yWmk3NVpnd1V4SWZhYUpkT000ZW16amJzRTRDY0FSaW03YUR2d0FkSWhGT3E5SUFUZXRpd2h3aFlm?oc=5"
+  },
+  {
+    "date": "2025-11-18",
+    "co": "SLB",
+    "operator": "bp",
+    "project": "SLB OneSubsea Awarded Subsea Boosting Contract for bp’s Tiber Project in Gulf of America",
+    "region": "Gulf of America",
+    "scope": "SLB OneSubsea Awarded Subsea Boosting Contract for bp’s Tiber Project in Gulf of America - SLB",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UOEFwOGMyZlI0NlBGOVYzU2NwY3hBTUhMdlNmbVlNSVJySFpJa3RENzhDeWtENHlJSG1teTFLVzctazFDOVhROUVxZUVBZXI2RzJxdy1kT3pDZTJiQi1abnJ5ZjJxbkxUcWRqNU16cmVGaUJTM1E?oc=5",
+    "source": "SLB Newsroom (Google News RSS)"
   },
   {
     "date": "2025-11-12",
@@ -3128,13 +3194,14 @@
     "date": "2025-09-17",
     "co": "BH",
     "operator": "Petrobras",
-    "project": "Baker Hughes secures multi-year contract with Petrobras for offshore stimulation vessels",
+    "project": "Petrobras extends Baker Hughes contract for offshore stimulation vessels",
     "region": "Brazil",
-    "scope": "Baker Hughes secures multi-year contract with Petrobras for offshore stimulation vessels - offshore-technology.com",
+    "scope": "Petrobras extends Baker Hughes contract for offshore stimulation vessels - Drilling Contractor",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSS1FMzhFeFpGRzlGRk15TXJPbkFzQV9kTS1qNE9keXl1d1N4am8xMHVJdklrRXFsc1hDbEhyd1FQUV9uU0psSXV0VDZSYTJKaVNNTUY2LWpOQ1JScl9POC16dTY0R0tFY01JMnZSYkF4RHZZTXpESXFTR0xBZlItT2J6WlZfSENtUU10WnNrN2htcVpYZGFieFhSUVQtdldQc2pVNW9ab0tyMG9PZnA1UzQ3SQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaWpGYWFlaVVwTjNtVTlXNVBlMy03WlVtOUFLajVVcDVFdEI3UWtZdlhXb2U4bkY3eExiVUViQVgyN0ZwM05Md1JFRE5Ub2VrMUpjdlNZdl9ueTkwaE93bk81QlcwY2hxaU1CbVRGRTVjUVVXQnM0SzVuNG5ZSUZPcVZHeV91Qm5nU182U0pDZmt4ZENPbm9KYTBxQ21qU2NIOHdJeUZGRnVRUXJ2WVE?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)"
   },
   {
     "date": "2025-09-17",
@@ -3358,7 +3425,7 @@
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR1Q3aGZ6alVrcVJMcFhZY2dSVVl1WlZOVEFCQjk1N25QLVNwcjdtSUZpRGV0RkVmN3I3d0xEbUx2ZFB5QzhGRUJQWnk4bk9UZmdGYUlnek9PVlY5YnFZdWh6bURENE9qS0ZaRzdLZDUzdHZPbzlLbTBwQnkzSFVwRVVJQjg4SnVQeEE1d2JqS0tGdi1yRXZWZFNRa0Rscnl0MVEwYTdHX0s1cWlmUzU0?oc=5"
   },
   {
-    "date": "2025-07-31",
+    "date": "2025-07-30",
     "co": "BH",
     "operator": "—",
     "project": "Baker Hughes Secures Contract for Genesis Energy’s Two Key Offshore Pipelines",
@@ -3430,6 +3497,19 @@
     "tag": "merger",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2Zxc0ZTTUMzQ2YtZ2NGS0gwVE14SzlJN1hsV3U4VTNHMGRtdmRFdlJYRHZSdE5qSU83LUZUdE0xT21MRjU4Y0xfN2Z2VnpISFY0WDhtOEozOHlGZUFUNzZKdm1iQXh3NEFTMWljWE92dmNqY2xSZ1hqMnplVGY1VTFiLTlZTjJLUDREdEl4R0g0cjg4M2Y2enNLdTdjX1dHNWRqWW43dXRrbjJNaVN0QlBWbTFWaFVaQ1E?oc=5",
     "source": "Subsea7 (Google News RSS)"
+  },
+  {
+    "date": "2025-07-24",
+    "co": "BH",
+    "operator": "—",
+    "project": "Baker Hughes to Supply Drag-reducing Agents to Genesis Energy, Increasing Offshore Pipeline Capacity",
+    "region": "Global",
+    "scope": "Baker Hughes to Supply Drag-reducing Agents to Genesis Energy, Increasing Offshore Pipeline Capacity - Baker Hughes",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVlVScDMxS0tuN2RQOUp4dVlEcG1qNnd3VzhDZW5DSTQ4Ulo4Rl9ZRS01UzZORGtPRnpqOVFORkZXdkJQdDdMMG5GcFNLYzZ0SG82UlZ1dkpTeTFpeFdTVExtbi1uZDYzUF95RllBUGNWaXJpTjVOUGNoM2tZN0xrYy1mTUdDSlhUVVNzRUVrcTdybERlMXZTVXljRmhIX000akNiNVpjQU1ycjlJT2JJYWZtUDVQWkpyS0E2QTdIc2xEQQ?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)"
   },
   {
     "date": "2025-07-23",
