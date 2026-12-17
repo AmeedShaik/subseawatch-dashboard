@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+# Runtime
+logs/
+*.log
+data/raw_items.json
+output/
+# Scrapling adaptive cache
+*.db
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Secrets
+.env
