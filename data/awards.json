@@ -263,13 +263,13 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
     "region": "Global",
-    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance UK",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)"
   },
   {
@@ -483,14 +483,14 @@
   {
     "date": "2026-11-05",
     "co": "SLB",
-    "operator": "bp",
-    "project": "SLB OneSubsea secures Aker BP contract for Lyra field in Norway",
-    "region": "North Sea",
-    "scope": "SLB OneSubsea secures Aker BP contract for Lyra field in Norway - Offshore Technology",
+    "operator": "—",
+    "project": "Lyra field: OneSubsea wins contract",
+    "region": "Middle East",
+    "scope": "Lyra field: OneSubsea wins contract - Oil & Gas Middle East",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ3JJbXlqVGNTLXBxdWFkTmYzNWZXWTV2eFJhU0JmajN0UkwwZHVXdWdjczg3RmhQekIxOVB0aXk4VjJwaFU1SzlCWm4tYWpVQnFYdWc2X3RlMzFLTEtXWUd6Ylp5Z1UwUGhnVTVPQVBsMG1fTUdmY3p6UzJTY3RkaVhEMjdPTk11eE13?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PVnZUZXRhb25GSXRUTDVIbkdoSDZfOFJFQUJsT2hIbk1qcHVGS1ZON0ZLZkJsSjB5ZHdibHBpaUt4T1g0WHhWLUFhd1dXMjhJUm12RVlQbzFyWUZmX3pKbnZGQXdyU1k5MFBwZVFSYnN5RWN5SHdjOE93?oc=5",
     "source": "SLB Newsroom (Google News RSS)"
   },
   {
@@ -1353,7 +1353,8 @@
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3gzZ2duNGlzZWJNdFlhdDJyVk5nVEdwOXlQdVpwREZVVk03R19wc1ZYcWhxWVdoSmc4OHdnZFF3cUdmTkY4eFcyNEJjVExQUEEzM3p0QUlndi1FbkYxWVQtd0hlWjE2VTkzTTZCTWJjdWh5bC03OHo4MWZ6NjAtTlhMZUVCSTJqZVNtWEdtZHEyUEl0ekJ3Z3AzV3c5czVzN1dOYTQ5SmxJV01KdzhhSQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3gzZ2duNGlzZWJNdFlhdDJyVk5nVEdwOXlQdVpwREZVVk03R19wc1ZYcWhxWVdoSmc4OHdnZFF3cUdmTkY4eFcyNEJjVExQUEEzM3p0QUlndi1FbkYxWVQtd0hlWjE2VTkzTTZCTWJjdWh5bC03OHo4MWZ6NjAtTlhMZUVCSTJqZVNtWEdtZHEyUEl0ekJ3Z3AzV3c5czVzN1dOYTQ5SmxJV01KdzhhSQ?oc=5",
+    "source": "Saipem (Google News RSS)"
   },
   {
     "date": "2026-07-31",
@@ -1803,6 +1804,19 @@
     "source": "Subsea7 (Google News RSS)"
   },
   {
+    "date": "2026-06-26",
+    "co": "BH",
+    "operator": "—",
+    "project": "Baker Hughes Wins Azule Energy Greater Paje Contract",
+    "region": "Global",
+    "scope": "Baker Hughes Wins Azule Energy Greater Paje Contract - Offshore Technology",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOald3QlZUUFRWQlBQc3pJQXk2N1I3bEYxTXFyd0VpUjZ6NVF0bnJKQldnQkVtOVM3RkFmMmRwWkJCbjh3M1k3UXM0WXBqaDRUM1MwbEFyUFNaMWxDRWNIeE1wdENicENLQnBya2xnSlVES2tvTE15THZvUlljdmxzVlNBZlg4dzdrR0xVLTVYdnNLZw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)"
+  },
+  {
     "date": "2026-06-25",
     "co": "BH",
     "operator": "—",
@@ -2210,6 +2224,19 @@
     "band": "n/a",
     "tag": "financial",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQUh1V21QR3pXaU1JaWEyN255cFRBSXZ2S2FqdXAyR1hoNGktNmlSMDZXYzA0bTgydXlvTHlRSEx0Ml9WQlVxRndpVmtmN0RXQ3Z3cThseGlHQzNoRy10bVNsWjBCN2lxNVFDNEJVRWxfak5pRkJ5ZHFtaVRXVlJHRlEzNzQ3dkJDajVCaGt0UHRxUGE4eTkzTDItMk1VQWI5d1ZycGc3b21MVnp5?oc=5"
+  },
+  {
+    "date": "2026-04-24",
+    "co": "BH",
+    "operator": "—",
+    "project": "Baker Hughes Q1 2026 net income surges to $930m",
+    "region": "Global",
+    "scope": "Baker Hughes Q1 2026 net income surges to $930m - Offshore Technology",
+    "value": "$500M–1B",
+    "band": "value",
+    "tag": "financial",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY1pfcHNpLXBfVmQ4ci1ETXlWWEk4Si1DTU1QYUd4aHJwR1JjWWNhZUx6cWE5YTE0MGJuUkZRR0xkNzZ3MG9nMUx4dFd2SWpybktCc3ExZkxFdnBjVDBwYXhZakJ5NXMwZ3JFZTFwN2FaRHA5clAyZ1Jjd2FMMko0ZHgxdEw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)"
   },
   {
     "date": "2026-04-22",
@@ -3719,14 +3746,14 @@
   {
     "date": "2025-08-27",
     "co": "BH",
-    "operator": "ENI",
-    "project": "Baker Hughes Wins Significant Subsea Production Systems and Services Award for Eni’s Cronos Gas Development",
-    "region": "Global",
-    "scope": "Baker Hughes Wins Significant Subsea Production Systems and Services Award for Eni’s Cronos Gas Development - Yahoo Finance",
+    "operator": "—",
+    "project": "Baker Hughes Wins Subsea Systems Contract for Indonesian Gas Development",
+    "region": "Asia Pacific",
+    "scope": "Baker Hughes Wins Subsea Systems Contract for Indonesian Gas Development - Moomoo",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkRWZi1DaEdoS2F4aVU1VVg2ZUtSMlNNMHVhcFFLQzZRc0FJYXFuTnh4X2pWTWFnRnluSnBkSnE1c29aU0pMOFBiRm1QZWJRNzl2el9Nano1NmpfMzJIWWg3QURnbGRocnN3OGRnS0FfLThCTUJ4ZkFMMU8tamdQeVJNUTdtWG1XbXpfN0hpSWNidGxWdG93Vw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGpmcXByWmFyZXQyZnZBSmNJUnJKSXhsaWpZNUh6VmlmNENxdzdFMFZnVW8yZGhfLUVUeS05RDBLZ0NnbkgzR1BUNE1tSXBuY1RwS3RvWWdyVWpYejBUOXdUUGJIWFhwNkRCX1MtamxYWnc1MkJ1QmZ1RVpnU1kxbnVqZ3F5RnhyY2M3U3pNd2toei1ieERnWlM4c21IdUlzdzVOUEZkQ2xkUmVpY3RhOWFzaEQ?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)"
   },
   {
