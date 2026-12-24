@@ -263,13 +263,13 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
     "region": "Global",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance UK",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)"
   },
   {
@@ -356,11 +356,11 @@
     "operator": "—",
     "project": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname",
     "region": "Guyana / Suriname",
-    "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Nasdaq",
+    "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzNLY1lLSmlNTUJQMl81V28tOS1iUDJ5OURYMjBYcmNaTzFKMU94bFE4OXFqWDJQLXVsVE54aDhJd3oxd2xseFgwOEFZSWlFbjJVLVBTZk5MWmNEVlBPOTVudkFhN0JMVUZCUm9pb1g2Q0xYSE1LN0ZqaDFiQW14U01FaXQ4YVpnMjJENVdRTzhaUnc5VjY1RFVR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMDUxTFZURWNjWkdldjA4RGFzaHpCMEc0RTVXbDQ0SE9Td3JaeXk2ank4Um9Wbi0zNDBHUjE2Zm1qc1NZVmRROTN0dEJHT0NySEhfU1hCbWJJT3RjNG1VWVFtbm5VZ0k3UzVfa2ZtbUdnZnprSGxrbXVyWGpzV1FZWWlSUEdhTUpEZ1ZGSlRsVFBQSDRMY2FGa3RCUlA?oc=5",
     "source": "Saipem (Google News RSS)"
   },
   {
@@ -483,14 +483,14 @@
   {
     "date": "2026-11-05",
     "co": "SLB",
-    "operator": "—",
-    "project": "Lyra field: OneSubsea wins contract",
-    "region": "Middle East",
-    "scope": "Lyra field: OneSubsea wins contract - Oil & Gas Middle East",
+    "operator": "bp",
+    "project": "SLB OneSubsea secures Aker BP contract for Lyra field in Norway",
+    "region": "North Sea",
+    "scope": "SLB OneSubsea secures Aker BP contract for Lyra field in Norway - Offshore Technology",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PVnZUZXRhb25GSXRUTDVIbkdoSDZfOFJFQUJsT2hIbk1qcHVGS1ZON0ZLZkJsSjB5ZHdibHBpaUt4T1g0WHhWLUFhd1dXMjhJUm12RVlQbzFyWUZmX3pKbnZGQXdyU1k5MFBwZVFSYnN5RWN5SHdjOE93?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ3JJbXlqVGNTLXBxdWFkTmYzNWZXWTV2eFJhU0JmajN0UkwwZHVXdWdjczg3RmhQekIxOVB0aXk4VjJwaFU1SzlCWm4tYWpVQnFYdWc2X3RlMzFLTEtXWUd6Ylp5Z1UwUGhnVTVPQVBsMG1fTUdmY3p6UzJTY3RkaVhEMjdPTk11eE13?oc=5",
     "source": "SLB Newsroom (Google News RSS)"
   },
   {
@@ -3561,6 +3561,19 @@
     "date": "2025-09-17",
     "co": "BH",
     "operator": "Petrobras",
+    "project": "Baker Hughes secures multi-year contract with Petrobras for offshore stimulation vessels",
+    "region": "Brazil",
+    "scope": "Baker Hughes secures multi-year contract with Petrobras for offshore stimulation vessels - Offshore Technology",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSS1FMzhFeFpGRzlGRk15TXJPbkFzQV9kTS1qNE9keXl1d1N4am8xMHVJdklrRXFsc1hDbEhyd1FQUV9uU0psSXV0VDZSYTJKaVNNTUY2LWpOQ1JScl9POC16dTY0R0tFY01JMnZSYkF4RHZZTXpESXFTR0xBZlItT2J6WlZfSENtUU10WnNrN2htcVpYZGFieFhSUVQtdldQc2pVNW9ab0tyMG9PZnA1UzQ3SQ?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)"
+  },
+  {
+    "date": "2025-09-17",
+    "co": "BH",
+    "operator": "Petrobras",
     "project": "Petrobras taps TechnipFMC for subsea work, Baker Hughes for stimulation vessels",
     "region": "Brazil",
     "scope": "Petrobras taps TechnipFMC for subsea work, Baker Hughes for stimulation vessels - Offshore Magazine",
@@ -3581,19 +3594,6 @@
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVjNhYjdsZVV2WUJGem1UMllPcXpteXNHRmxsZ1daRGVRb2gtZU9Ua3RmU3I2eTFwdnp6YTJlbS1heXBuOUx1cHNWZ2s3dFZyUHY2VDZoRlFVWUVaRUcyRkV3eW5MWDRUNFVwcVprTjA0bWRqS2pPb25HalR3aHUycThDYnhrWkNpaUtnMXFna2tzajRMVVNjYzFTdW1LMld0Q19TNXA3OFBxN0QxNVdIMFZNYVkyb01vY0xaNkFxdlhIb1U?oc=5"
-  },
-  {
-    "date": "2025-09-17",
-    "co": "BH",
-    "operator": "Petrobras",
-    "project": "Baker Hughes Secures Multi-Year Contract With Petrobras For Offshore Stimulation Vessels",
-    "region": "Brazil",
-    "scope": "Baker Hughes Secures Multi-Year Contract With Petrobras For Offshore Stimulation Vessels - Ocean News & Technology",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ0VQUzZ2U281VE1KWVk3MjBNV1ZtaXA1UGJEdVZTcWZiT3ZmWHg0MElPVjZMNXMyOXVaaU9YM0EtRmVkd19YS19NTVMyUmJBYUJtakNvYnk5Z0g2R2ZiT3lWUUhNQ2NXZi1FdXBPYTgxdXJ3SmFhc1VZQXpPTkRwcGUzbVl0aEhkVE44WXZoeWZZVmh1QlA4d1pHSTkzcDV5TDB3NDJsMExDSnBoMGVIVnRiVFBtelBXaWxvRzlKcjc?oc=5",
-    "source": "Baker Hughes Subsea (Google News RSS)"
   },
   {
     "date": "2025-09-14",
@@ -3746,14 +3746,14 @@
   {
     "date": "2025-08-27",
     "co": "BH",
-    "operator": "—",
-    "project": "Baker Hughes Wins Subsea Systems Contract for Indonesian Gas Development",
-    "region": "Asia Pacific",
-    "scope": "Baker Hughes Wins Subsea Systems Contract for Indonesian Gas Development - Moomoo",
+    "operator": "ENI",
+    "project": "Baker Hughes Wins Significant Subsea Production Systems and Services Award for Eni’s Cronos Gas Development",
+    "region": "Global",
+    "scope": "Baker Hughes Wins Significant Subsea Production Systems and Services Award for Eni’s Cronos Gas Development - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGpmcXByWmFyZXQyZnZBSmNJUnJKSXhsaWpZNUh6VmlmNENxdzdFMFZnVW8yZGhfLUVUeS05RDBLZ0NnbkgzR1BUNE1tSXBuY1RwS3RvWWdyVWpYejBUOXdUUGJIWFhwNkRCX1MtamxYWnc1MkJ1QmZ1RVpnU1kxbnVqZ3F5RnhyY2M3U3pNd2toei1ieERnWlM4c21IdUlzdzVOUEZkQ2xkUmVpY3RhOWFzaEQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkRWZi1DaEdoS2F4aVU1VVg2ZUtSMlNNMHVhcFFLQzZRc0FJYXFuTnh4X2pWTWFnRnluSnBkSnE1c29aU0pMOFBiRm1QZWJRNzl2el9Nano1NmpfMzJIWWg3QURnbGRocnN3OGRnS0FfLThCTUJ4ZkFMMU8tamdQeVJNUTdtWG1XbXpfN0hpSWNidGxWdG93Vw?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)"
   },
   {
