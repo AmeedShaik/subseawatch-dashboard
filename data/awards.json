@@ -263,13 +263,13 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
-    "region": "Global",
-    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
+    "region": "Asia Pacific",
+    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance Australia",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmZuVE9UQnJMd2FoVFpSa0FiNmdJTXowc1BwTmpGNEM5ZUtrbjZLQWVNYUtyOGRraWRvWTBjM0hoN3FDSDVOTlV1aXoyMU5nOFMxVmY1WlBvem5sckg2YVNwYUJiUDMtUG51RjdVUDlIUEVudXpwMjUxLWpDSlNYQlBZaUwxdU9ZZGRwNw?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)"
   },
   {
@@ -356,11 +356,11 @@
     "operator": "—",
     "project": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname",
     "region": "Guyana / Suriname",
-    "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Yahoo Finance",
+    "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Nasdaq",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMDUxTFZURWNjWkdldjA4RGFzaHpCMEc0RTVXbDQ0SE9Td3JaeXk2ank4Um9Wbi0zNDBHUjE2Zm1qc1NZVmRROTN0dEJHT0NySEhfU1hCbWJJT3RjNG1VWVFtbm5VZ0k3UzVfa2ZtbUdnZnprSGxrbXVyWGpzV1FZWWlSUEdhTUpEZ1ZGSlRsVFBQSDRMY2FGa3RCUlA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzNLY1lLSmlNTUJQMl81V28tOS1iUDJ5OURYMjBYcmNaTzFKMU94bFE4OXFqWDJQLXVsVE54aDhJd3oxd2xseFgwOEFZSWlFbjJVLVBTZk5MWmNEVlBPOTVudkFhN0JMVUZCUm9pb1g2Q0xYSE1LN0ZqaDFiQW14U01FaXQ4YVpnMjJENVdRTzhaUnc5VjY1RFVR?oc=5",
     "source": "Saipem (Google News RSS)"
   },
   {
@@ -767,6 +767,19 @@
     "source": "Subsea7 (Google News RSS)"
   },
   {
+    "date": "2026-10-14",
+    "co": "S7",
+    "operator": "Petrobras",
+    "project": "Saipem, Subsea7 cite Petrobras’ power in Brazilian merger defense",
+    "region": "Brazil",
+    "scope": "Saipem, Subsea7 cite Petrobras’ power in Brazilian merger defense - MLex",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "merger",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREVZWEcxLXR0NnRMNjVmOGhiTzUtb2Exa19BcGR2SFJwUE1uOU5wZlJyY3hIcDZBdTJWdDR2c3dTeExhOTVueUo4ZWhPZ0NwYkZSbTJsaVJaRTYySFR2SnpoQ2dxa0JUZ1F1VmhzYWhsNDZuZUlDQXNaSTFtWEtVejdDMzlKejFwb2lYNVNmOUYxdEowV1Fnb1VvMjNXbzRjLXZaTFM4WnVTQdIBWkFVX3lxTFBIZ3BrdmVjXzk1VzlxSDZPQmJ6azR2TGYtdTZHeS1Eem1uMkNBMzV1dk1YZTZWSkVMOVk0STd1eGY4Xy1fLWRkTVRJWE9OSWZ5QXp2NnpUdGF3Zw?oc=5",
+    "source": "Subsea7 (Google News RSS)"
+  },
+  {
     "date": "2026-10-08",
     "co": "FTI",
     "operator": "Petrobras",
@@ -1151,6 +1164,19 @@
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDNzRE52V2FYeHB3VnhaUnNFSndycUU1cmJKeXh4cHRVejYxRVY5R2NlOTRJZ3pHZHlTVVRPZERVQ0FaREw3aGtIemUwN0ROUEZTek42U3pER1Y1VTRycXRVYlM0Y1R4V1NtZ0xtNzl6OXNBMHJpd2VfVlBaV29lb1EtZERYUHE4d2NKRG5SanVacUtNaTh6Tkt3?oc=5"
+  },
+  {
+    "date": "2026-08-31",
+    "co": "S7",
+    "operator": "—",
+    "project": "Saipem-Subsea7 merger investigation suspended in EU",
+    "region": "Global",
+    "scope": "Saipem-Subsea7 merger investigation suspended in EU - MLex",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "merger",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVZxRUVXSmd5MmVqUE9tbHYxN0kwSk8wLWFxRmkxTnFoZjR6WnhqMHVNODFvVXhraV9OcUNxYlQ0TzRpS2FLV1hNNWJzLXZIQUwxRWFJTTVremRpSUYzSVhnRnRrbzJuTE9mald3azlpNHhVdlE3Rl9BUmgxYjc3T3huWS1uTnVrUzJFdzZDdTRVMmNZWFVfRHh30gFaQVVfeXFMT0FRT3Z1M3VrZVV5QUJoSmlFVS1fUGk2N01CU1k1bXN3M0p2R0JEMU5UaWxzNW9TcTZGSmFOZFctS0w1bnNEc2FkVmgwd1QybE4yVTdhNUlJSlBB?oc=5",
+    "source": "Subsea7 (Google News RSS)"
   },
   {
     "date": "2026-08-26",
@@ -3786,14 +3812,14 @@
   {
     "date": "2025-08-27",
     "co": "BH",
-    "operator": "ENI",
-    "project": "Baker Hughes Wins Significant Subsea Production Systems and Services Award for Eni’s Cronos Gas Development",
-    "region": "Global",
-    "scope": "Baker Hughes Wins Significant Subsea Production Systems and Services Award for Eni’s Cronos Gas Development - Yahoo Finance",
+    "operator": "—",
+    "project": "Baker Hughes Wins Subsea Systems Contract for Indonesian Gas Development",
+    "region": "Asia Pacific",
+    "scope": "Baker Hughes Wins Subsea Systems Contract for Indonesian Gas Development - Moomoo",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkRWZi1DaEdoS2F4aVU1VVg2ZUtSMlNNMHVhcFFLQzZRc0FJYXFuTnh4X2pWTWFnRnluSnBkSnE1c29aU0pMOFBiRm1QZWJRNzl2el9Nano1NmpfMzJIWWg3QURnbGRocnN3OGRnS0FfLThCTUJ4ZkFMMU8tamdQeVJNUTdtWG1XbXpfN0hpSWNidGxWdG93Vw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGpmcXByWmFyZXQyZnZBSmNJUnJKSXhsaWpZNUh6VmlmNENxdzdFMFZnVW8yZGhfLUVUeS05RDBLZ0NnbkgzR1BUNE1tSXBuY1RwS3RvWWdyVWpYejBUOXdUUGJIWFhwNkRCX1MtamxYWnc1MkJ1QmZ1RVpnU1kxbnVqZ3F5RnhyY2M3U3pNd2toei1ieERnWlM4c21IdUlzdzVOUEZkQ2xkUmVpY3RhOWFzaEQ?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)"
   },
   {
